@@ -73,11 +73,13 @@ with subtractive cuts. Scored 100/100. *(Code private.)*
 
 ---
 
-## 🎨 Computer Graphics — Software Renderers (Fall 2026, in progress)
+## 🎨 Computer Graphics — Software Renderers (Fall 2026)
 Renderers written from scratch in Java, no graphics APIs: a recursive ray tracer
 with reflection, refraction, soft shadows, depth of field, motion blur, and
 triangle-mesh rendering; a rasterization pipeline with flat and smooth shading;
-and implicit-surface modeling (blobby surfaces, sweeps, twists). *(Code private.)*
+implicit-surface modeling (blobby surfaces, sweeps, twists); and mesh processing —
+loop subdivision, per-vertex normals, face extrusion, and noise displacement on
+half-edge meshes. *(Code private.)*
 
 | | |
 |---|---|
@@ -87,6 +89,10 @@ and implicit-surface modeling (blobby surfaces, sweeps, twists). *(Code private.
 
 *Ray-traced glass bunny and mirror · reflective spheres · depth of field · texture
 mapping · smooth shading · implicit surfaces.*
+
+![Mesh operations](graphics/mesh-operations.jpg)
+*Mesh processing — face extrusion spikes · subdivision-smoothed Stanford bunny ·
+noise-displaced torus.*
 
 ---
 
