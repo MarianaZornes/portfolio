@@ -96,7 +96,7 @@ noise-displaced torus.*
 
 ---
 
-## 🧠 Knowledge-Based AI — Agents (Fall 2026, in progress)
+## 🧠 Knowledge-Based AI — Agents (Fall 2026)
 A semester of classical AI agents in Python, no ML libraries: an **ARC-AGI agent**
 using generate-and-test over extract → reorient → recolor rule pipelines — every
 candidate rule must reproduce all training pairs exactly before it may predict —
