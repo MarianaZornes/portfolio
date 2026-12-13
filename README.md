@@ -111,7 +111,7 @@ run on the public ARC-AGI training set.*
 
 ---
 
-## 🧪 HCI / UX Research — Household Calendar Redesign (Fall 2026, in progress)
+## 🧪 HCI / UX Research — Household Calendar Redesign (Fall 2026)
 A full design-lifecycle research project: needfinding survey (n = 24), heuristic
 evaluation of Google Calendar's event flow, three low-fidelity prototypes tested
 with 16 interviewees, and a medium-fidelity combined design evaluated with paired
@@ -125,6 +125,25 @@ acknowledgement state, and a bring list that surfaces in the reminder.
 
 *Final medium-fidelity prototype — owner field and bring list at creation; assigned /
 seen / accepted states visible in the week grid; the two notification moments that matter.*
+
+### Group Trip Planner — team research project (4-person team)
+The problem: group trips stall in the group chat — one person ends up doing
+everything. Needfinding (survey n = 25, participant observation of three real
+trips, heuristic evaluation), three medium-fidelity design alternatives evaluated
+within-subjects (23 valid responses, Friedman tests), and a final high-fidelity
+interactive Figma prototype built around polls and a visible to-do state.
+
+**My contributions:** wrote and ran the heuristic evaluation — 12 violations
+logged against six of Nielsen's heuristics, severity-rated 0–4, across Wanderlog
+and the group-chat-plus-shared-doc workflow it competes with — wrote the overall
+results synthesis, and contributed to design brainstorming.
+
+| | | |
+|---|---|---|
+| ![Trip page](hci/team-trip-page.jpg) | ![Stay poll](hci/team-stay-poll.jpg) | ![Itinerary map](hci/team-itinerary-map.jpg) |
+
+*The team's final prototype — trip page with group status, booking poll, and
+itinerary map. (Prototype screens are team work.)*
 
 ---
 
